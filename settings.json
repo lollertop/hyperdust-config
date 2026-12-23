@@ -1,10 +1,13 @@
 {
-  "version": 1,
+  "version": 2,
   "latest": 1,
-  "off": {},
+  "off": {
+    "god": "Online test"
+  },
   "num": {},
   "chars": {},
   "oldAdd": [],
   "oldRemove": [],
-  "remotes": {}
+  "remotes": {},
+  "message": "Online settings work"
 }
