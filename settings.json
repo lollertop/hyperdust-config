@@ -1,10 +1,54 @@
 {
-  "version": 3,
+  "version": 4,
   "latest": 1,
   "off": {},
   "num": {},
   "chars": {},
   "oldAdd": [],
-  "oldRemove": [],
-  "remotes": {}
+  "oldRemove": [
+    "3dSansBoneRush",
+    "3dSansBoneRush+",
+    "Bone Jumps",
+    "Bone Surge",
+    "Bone Waves",
+    "Bones",
+    "Bones.",
+    "FastBoneRush",
+    "Flaming Hook",
+    "Floating Brella",
+    "FloatingUmbrella",
+    "GTFriskFlyRush",
+    "Horror Bones",
+    "HorrortalePapyrusBones+",
+    "IceSansGlacierRush",
+    "LowTierLightning",
+    "SnowdinEncounterBoneJumps",
+    "Stomp Bones",
+    "TerribleStoryBoneJumps",
+    "UnderWorldPapyrusBones",
+    "UnderswapSansBoneShield",
+    "UnderswapSansBones"
+  ],
+  "remotes": {},
+  "guide": {
+    "USSans": {
+      "old": "Bone Rush (upgrade 4), Long Bone (upgrade 4)",
+      "note": "His usual bones do not get better: the server moves them itself. Only the attacks of upgrade 4 do."
+    },
+    "PrePacifist": {
+      "old": "Heavy Rain"
+    },
+    "USPapyrus": {
+      "hide": true
+    },
+    "XmasUSPapyrus": {
+      "hide": true
+    },
+    "IceSans": {
+      "hide": true
+    },
+    "Ut3dBBSans": {
+      "hide": true
+    }
+  }
 }
