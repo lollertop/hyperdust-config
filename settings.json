@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "latest": 1,
   "off": {},
   "num": {},
@@ -50,5 +50,13 @@
     "Ut3dBBSans": {
       "hide": true
     }
+  },
+  "desc": {
+    "god": "Full HP again after every hit, for Sans with HP",
+    "touch": "Old attacks do nothing to you. Turn off any time"
+  },
+  "tip": {
+    "god": "USEFUL ONLY ON SANS WITH HP. On a normal Sans use Smart dodge above instead, while it is on this switch does nothing.\n\nHOW IT WORKS\nSends the dodge signal whenever your HP drops, and the server heals you to full.\n\nA hit bigger than all your HP can still kill you.",
+    "touch": "WORKS ONLY ON OLD ATTACKS\nThe ones that hit by touching you, with the old static animation. Your body stops reporting touches, so they pass through.\n\nNew attacks are measured by the server and still hit you, so do not rely on it against them. An old attack that flies loose can sometimes still hit too.\n\nWhile it is on, lobby teleports and pickups do not work either."
   }
 }
